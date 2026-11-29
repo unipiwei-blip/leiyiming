@@ -446,7 +446,7 @@ def article_mini_grid():
     for i, a in enumerate(ARTICLES[:3]):
         cards.append(f'''<a class="article-mini glass reveal d{i}" href="{a["slug"]}">
 <div class="mini-shot"><img src="assets/img/{a["cover"]}" alt="{a["cover_alt"]}" loading="lazy"></div>
-<div class="mini-copy"><span class="pill">{a["label"]} · {a.get("author", "雷一鸣")} · {a["date"]}</span>
+<div class="mini-copy"><span class="pill">{a["label"]}{" · " + author_text(a) if author_text(a) else ""} · {a["date"]}</span>
 <h3 class="h3">{a["card_title"]}</h3><p class="one-line">{a["teaser"]}</p></div>
 </a>''')
     more = ('<div class="center mt-l"><a class="btn btn-primary" href="articles.html">查看全部述评 '
@@ -460,7 +460,7 @@ def article_cards():
         pg = i // per + 1
         cards.append(f'''<a class="article-card glass reveal" href="{a["slug"]}" data-page="{pg}">
 <div class="article-card-shot"><img src="assets/img/{a["cover"]}" alt="{a["cover_alt"]}" loading="lazy"></div>
-<div class="article-card-body"><span class="pill">{a["label"]} · {a.get("author", "雷一鸣")} · {a["date"]}</span>
+<div class="article-card-body"><span class="pill">{a["label"]}{" · " + author_text(a) if author_text(a) else ""} · {a["date"]}</span>
 <h3 class="h3">{a["card_title"]}</h3><p class="one-line">{a["teaser"]}</p>
 <span class="link-more">阅读述评 {icon("arrow", 15)}</span></div></a>''')
     total = (len(ARTICLES) + per - 1) // per
@@ -495,7 +495,7 @@ def topic_cards(items, cat=None):
         cat_name = a.get("category", "一鸣述评")
         cat_link = cat["slug"] if cat else CATEGORY_BY_NAME.get(cat_name, {}).get("slug", "articles.html")
         label = (f'<div class="card-cat"><a class="pill" href="{cat_link}">{cat_name}</a>'
-                 f'<span class="pill">{a.get("author", "雷一鸣")} · {a["date"]}</span></div>')
+                 f'<span class="pill">{author_text(a) + " · " if author_text(a) else ""}{a["date"]}</span></div>')
         cards.append(f'''<div class="article-card glass reveal" data-page="{pg}">
 <a class="article-card-shot" href="{a["slug"]}"><img src="assets/img/{a["cover"]}" alt="{a["cover_alt"]}" loading="lazy"></a>
 <div class="article-card-body">{label}
@@ -523,15 +523,22 @@ def page_topic(cat):
                  b, "articles")
 
 
+def author_text(a):
+    """署名文本：no_author 为真的文章不显示作者"""
+    if a.get("no_author"):
+        return ""
+    return a.get("author", "雷一鸣")
+
+
 def page_article(a):
     cat = CATEGORY_BY_NAME.get(a.get("category"))
     cat_tag = f'<a class="pill" href="{cat["slug"]}">{cat["name"]}</a>' if cat else ""
     tags = cat_tag + "".join(f'<span class="pill">{t}</span>' for t in a["tags"])
     crumb_cat = (f' / <a href="{cat["slug"]}">{cat["name"]}</a>' if cat else "")
-    author = a.get("author", "雷一鸣")
+    author = author_text(a)
     author_href = a.get("author_href", "founder.html")
     author_html = (f'<a class="article-author" href="{author_href}">{author}</a>'
-                   f' <span class="article-meta-sep">·</span> ')
+                   f' <span class="article-meta-sep">·</span> ') if author else ""
     hero = f'''<section class="article-hero"><div class="container">
 <div class="crumb"><a href="index.html">{BRAND}</a> / <a href="articles.html">一鸣述评</a>{crumb_cat} / 正文</div>
 <h1>{a["title"]}</h1>
