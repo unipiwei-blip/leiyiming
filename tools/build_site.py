@@ -112,6 +112,8 @@ def head(page, title, desc, keywords):
     og_desc = desc
     if is_detail:
         share_url = SITE_URL + "assets/img/" + share_image_name(page)
+        if not os.path.exists(os.path.join(ROOT, "assets", "img", share_image_name(page))):
+            share_url = cover_url
         og_img = share_url
         og_desc = share_summary(desc)
         itemprop = (f'<meta itemprop="name" content="{full_title}">\n'
@@ -189,7 +191,7 @@ def head(page, title, desc, keywords):
             "@type": "Article", "@id": url + "#article",
             "headline": art["title"], "description": art["desc"],
             "image": cover_url, "datePublished": art["date_iso"],
-            "author": {"@id": SITE_URL + "#organization"},
+            "dateModified": art.get("modified_iso", art["date_iso"]),
             "publisher": {"@id": SITE_URL + "#organization"},
             "mainEntityOfPage": {"@id": url + "#webpage"},
             "articleSection": "一鸣述评", "keywords": art["keywords"],
@@ -202,7 +204,6 @@ def head(page, title, desc, keywords):
 <title>{full_title}</title>
 <meta name="description" content="{desc}">
 <meta name="keywords" content="{keywords}">
-<meta name="author" content="{BRAND}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="baidu-site-verification" content="codeva-MnLZTKk5Nq" />
 <meta name="theme-color" content="#1a6bff">
