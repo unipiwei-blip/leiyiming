@@ -11,6 +11,24 @@ W4 = os.path.join(PROJECT, "_work", "articles")
 
 META = [
     {
+        "paras": os.path.join(W4, "o1_paras.txt"),
+        "slug": "article-aq-jingshen-shengli.html", "category": "一鸣述评",
+        "label": "时事评论", "date": "2026年12月5日", "date_iso": "2026-12-05",
+        "title": "从阿Q到中年人：我们都曾有过自己的「精神胜利法」",
+        "card_title": "从阿Q到中年人的精神胜利法",
+        "full_title": "从阿Q到中年人：我们都曾有过自己的「精神胜利法」",
+        "summary": "从鲁迅笔下的阿Q说起，谈中年人在工作、职称与生活中的自我安慰，以及调整心态与逃避现实的那条界线。",
+        "teaser": "调整心态，还是逃避现实",
+        "cover": "cover-o1.jpg", "cover_alt": "阅读与思考主题插画",
+        "tags": ["阿Q正传", "精神胜利法", "中年思考", "教师成长"],
+        "keywords": "精神胜利法,阿Q正传,中年人,高校教师,职称评审,雷一鸣工作室",
+        "desc": "一位高校教师从阿Q的精神胜利法说起，谈中年人在职业、职称与生活中的自我安慰，以及调整心态与逃避现实的界限。",
+        "highlight_kw": [],
+        "see_also": [("一鸣述评", "topic-yiming.html"),
+                     ("职业发展这条长路", "article-zhiye-fazhan.html"),
+                     ("与自己和解", "article-hejie.html")],
+    },
+    {
         "paras": os.path.join(W4, "n1_paras.txt"),
         "slug": "article-fudaoyuan-zhuanyehua.html", "category": "职称之路",
         "label": "职业发展", "date": "2026年12月1日", "date_iso": "2026-12-01",
@@ -1425,6 +1443,20 @@ for cfg in META:
     articles.append(art)
     print(cfg["slug"], "原始段", len(raw), "-> blocks", len(blocks),
           "配图", sum(1 for b in blocks if b["t"] == "img"))
+
+# 合并外部固化的文章（另一条工作线直接写生成产物的 7 篇思政文章）
+# 数据源：tools/extra_articles.json，随仓库保存，重建时自动并入，避免覆盖丢失
+extra_path = os.path.join(TOOLS, "extra_articles.json")
+if os.path.exists(extra_path):
+    extra = json.load(open(extra_path, encoding="utf-8"))
+    known = {a["slug"] for a in articles}
+    added = 0
+    for a in extra:
+        if a["slug"] not in known:
+            articles.append(a)
+            known.add(a["slug"])
+            added += 1
+    print("合并外部文章", added, "篇，总计", len(articles), "篇")
 
 out = ("# -*- coding: utf-8 -*-\n"
        '"""「一鸣述评」栏目文章数据；正文取自公众号原文，仅作标点和尾注清理。"""\n\n'
