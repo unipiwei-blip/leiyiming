@@ -11,6 +11,26 @@ W4 = os.path.join(PROJECT, "_work", "articles")
 
 META = [
     {
+        "paras": os.path.join(W4, "p1_paras.txt"),
+        "slug": "article-banquan-weiquan.html", "category": "一鸣述评",
+        "label": "时事评论", "date": "2026年12月6日", "date_iso": "2026-12-06",
+        "title": "法护原创，律守文心：给创作者的版权撑起一把伞",
+        "card_title": "给原创撑起版权保护伞",
+        "full_title": "法护原创，律守文心：给创作者的版权撑起一把伞",
+        "summary": "从东莞市青工作协携手律所搭建版权维权平台说起，谈基层写作者的版权意识、维权渠道与创作权益保障。",
+        "teaser": "保护原创就是保护表达勇气",
+        "cover": "cover-p1.jpg", "cover_alt": "文学创作与法律主题插画",
+        "tags": ["版权保护", "原创维权", "文学创作", "行业交流"],
+        "keywords": "版权保护,原创维权,文学作品版权登记,东莞青年产业工人作家协会,雷一鸣工作室",
+        "desc": "以协会副秘书长视角记述东莞市青工作协与律所共建版权维权平台的走访与授牌，谈基层创作者的版权保障。",
+        "highlight_kw": ["一、为什么要把法律服务请进来",
+                         "二、一场务实的座谈",
+                         "三、授牌之后，才是真正的开始"],
+        "see_also": [("一鸣述评", "topic-yiming.html"),
+                     ("交流分享", "topic-jiangtang.html"),
+                     ("主理人雷一鸣", "founder.html")],
+    },
+    {
         "paras": os.path.join(W4, "o1_paras.txt"),
         "slug": "article-aq-jingshen-shengli.html", "category": "一鸣述评",
         "label": "时事评论", "date": "2026年12月5日", "date_iso": "2026-12-05",
