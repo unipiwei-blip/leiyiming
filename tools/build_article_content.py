@@ -11,6 +11,24 @@ W4 = os.path.join(PROJECT, "_work", "articles")
 
 META = [
     {
+        "paras": os.path.join(W4, "q1_paras.txt"),
+        "slug": "article-panghuang-zhishifenzi.html", "category": "一鸣述评",
+        "label": "时事评论", "date": "2026年12月7日", "date_iso": "2026-12-07",
+        "title": "从《彷徨》到现实：知识分子的精神困境与价值坚守",
+        "card_title": "从彷徨到现实的思考",
+        "full_title": "从《彷徨》到现实：新时代知识分子的精神困境与价值坚守",
+        "summary": "从鲁迅《彷徨》谈起，结合高校教师的现实处境，谈知识分子在理想与现实之间的精神困境与价值坚守。",
+        "teaser": "在现实里找到能坚守的部分",
+        "cover": "cover-q1.jpg", "cover_alt": "阅读与思考主题插画",
+        "tags": ["彷徨", "知识分子", "价值坚守", "高校教师"],
+        "keywords": "鲁迅彷徨,知识分子,精神困境,价值坚守,高校教师,雷一鸣工作室",
+        "desc": "一位高校教师从鲁迅《彷徨》谈起，结合二十年的工作经历，谈知识分子面对职称考核与现实压力时如何保持独立思考与价值坚守。",
+        "highlight_kw": [],
+        "see_also": [("一鸣述评", "topic-yiming.html"),
+                     ("从阿Q到中年人", "article-aq-jingshen-shengli.html"),
+                     ("职业发展这条长路", "article-zhiye-fazhan.html")],
+    },
+    {
         "paras": os.path.join(W4, "p1_paras.txt"),
         "slug": "article-banquan-weiquan.html", "category": "一鸣述评",
         "label": "时事评论", "date": "2026年12月6日", "date_iso": "2026-12-06",
