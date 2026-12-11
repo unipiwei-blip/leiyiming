@@ -11,6 +11,27 @@ W4 = os.path.join(PROJECT, "_work", "articles")
 
 META = [
     {
+        "paras": os.path.join(W4, "r1_paras.txt"),
+        "slug": "article-ketang-guanli-chongtu.html", "category": "一鸣述评",
+        "label": "时事评论", "date": "2026年12月11日", "date_iso": "2026-12-11",
+        "title": "当课堂管理遭遇冲突：我们该如何守护教师的教育尊严",
+        "card_title": "课堂冲突与教育尊严",
+        "full_title": "一鸣述评｜当课堂管理遭遇冲突，我们该如何守护教师的教育尊严？",
+        "summary": "从一起高校课堂师生冲突说起，谈教师的课堂管理权、学生的行为边界，以及如何在规则与关怀之间守护教育尊严。",
+        "teaser": "有尊严地教，有秩序地学",
+        "cover": "cover-r1.jpg", "cover_alt": "课堂与师生交流主题插画",
+        "tags": ["课堂管理", "师生关系", "教育尊严", "高校教育"],
+        "keywords": "课堂管理,师生冲突,教师尊严,高校课堂纪律,教育规则,雷一鸣工作室",
+        "desc": "一位高校教师从一起课堂师生冲突事件谈起，谈课堂管理权、学生行为边界与网络舆论，主张教师有尊严地教、学生有秩序地学。",
+        "highlight_kw": ["一、课堂不是一个可以随意对待规则的地方",
+                         "二、支持教师履职，不等于认可冲突中的所有行为",
+                         "三、不能让网络情绪代替事实判断",
+                         "四、把冲突变成一次教育契机"],
+        "see_also": [("一鸣述评", "topic-yiming.html"),
+                     ("一节课学生带走了什么", "article-ketang-canyu.html"),
+                     ("主题班会怎么开", "article-zhuti-banhui.html")],
+    },
+    {
         "paras": os.path.join(W4, "q1_paras.txt"),
         "slug": "article-panghuang-zhishifenzi.html", "category": "一鸣述评",
         "label": "时事评论", "date": "2026年12月7日", "date_iso": "2026-12-07",
@@ -1499,9 +1520,14 @@ if os.path.exists(extra_path):
             added += 1
     print("合并外部文章", added, "篇，总计", len(articles), "篇")
 
+data_py = json.dumps(articles, ensure_ascii=False, indent=4)
+# json.dumps 输出的是 JSON 字面量（true/false/null），写进 .py 会非法；
+# 转成合法的 Python 字面量，兼容外部固化文章里的布尔字段（如 no_author）。
+data_py = (data_py.replace(": true", ": True").replace(": false", ": False")
+           .replace(": null", ": None"))
 out = ("# -*- coding: utf-8 -*-\n"
        '"""「一鸣述评」栏目文章数据；正文取自公众号原文，仅作标点和尾注清理。"""\n\n'
-       "ARTICLES = " + json.dumps(articles, ensure_ascii=False, indent=4) + "\n\n"
+       "ARTICLES = " + data_py + "\n\n"
        "ARTICLE = ARTICLES[0]  # 兼容旧引用\n")
 path = os.path.join(TOOLS, "article_content.py")
 open(path, "w", encoding="utf-8").write(out)
