@@ -13,14 +13,7 @@
   <url><loc>https://www.oals.cn/svc-lecture.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.oals.cn/svc-counseling.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.oals.cn/founder.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.oals.cn/article-kaofeng-chengxin.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.oals.cn/article-cuozhe-jiaoyu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.oals.cn/article-guofang-jiaoyu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.oals.cn/article-zhiyuan-fuwu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.oals.cn/article-sizheng-yitihua.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.oals.cn/article-meiyu-runjin.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.oals.cn/article-xueweifa-shijian.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.oals.cn/article-wangbao-yanxing.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-ai-chujing-dianshang.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-ketang-guanli-chongtu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-panghuang-zhishifenzi.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-banquan-weiquan.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -91,6 +84,8 @@
   <url><loc>https://www.oals.cn/article-keyan-xiezuo.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-shebao.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-studio-intro.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-wangbao-yanxing.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-xueweifa-shijian.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-guojia-anquan.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-shijian-yueren.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-xuesheng-ganbu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -109,6 +104,12 @@
   <url><loc>https://www.oals.cn/article-shiyongqi-hetong.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-xianfa-richang.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/article-shensu-guocheng.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-kaofeng-chengxin.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-cuozhe-jiaoyu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-guofang-jiaoyu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-zhiyuan-fuwu.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-sizheng-yitihua.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.oals.cn/article-meiyu-runjin.html</loc><lastmod>2026-12-15</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.oals.cn/topic-qiuxue.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.oals.cn/topic-zhicheng.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.oals.cn/topic-keyan.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>

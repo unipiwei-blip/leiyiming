@@ -11,6 +11,31 @@ W4 = os.path.join(PROJECT, "_work", "articles")
 
 META = [
     {
+        "paras": os.path.join(W4, "s1_paras.txt"),
+        "slug": "article-ai-chujing-dianshang.html", "category": "高教观察",
+        "label": "高等教育", "date": "2026年12月15日", "date_iso": "2026-12-15",
+        "title": "从喀什的直播间说起：人工智能、跨境电商与大学生的就业现场",
+        "card_title": "从喀什直播间看就业现场",
+        "full_title": "从喀什的直播间说起：人工智能、跨境电商与大学生的就业现场",
+        "summary": "从粤兵丝路电商产业园的AI+跨境电商人才培育说起，谈产教融合怎样走进真实场景，以及学生该如何理解人工智能时代的就业。",
+        "teaser": "把学生放进真实的产业链",
+        "cover": "cover-s1.jpg", "cover_alt": "跨境电商与教学实践主题插画",
+        "body_images": [
+            {"after": 1, "src": "chanye-jidi.jpg", "cap": "代表团在跨境电商产教融合实训基地考察"},
+            {"after": 9, "src": "chanye-zhibo.jpg", "cap": "基地直播间里的数字人直播与产品展示"},
+        ],
+        "tags": ["人工智能", "跨境电商", "产教融合", "大学生就业"],
+        "keywords": "人工智能,跨境电商,产教融合,大学生就业,援疆,雷一鸣工作室",
+        "desc": "一位高校教师从喀什跨境电商人才培育案例出发，谈真实场景对能力成长的意义、人工智能时代学生的核心竞争力，以及产教融合该怎样做实。",
+        "highlight_kw": ["一、它解决的不是一堂课的问题",
+                         "二、人工智能把门槛降下来，但没把要求取消",
+                         "三、九个月的陪跑，比一次培训更重要",
+                         "四、学生该从哪里下手"],
+        "see_also": [("高教观察", "topic-gaojiao.html"),
+                     ("1270万毕业生就业指导", "article-1270wan-jiuye.html"),
+                     ("专题讲座与座谈交流", "svc-lecture.html")],
+    },
+    {
         "paras": os.path.join(W4, "r1_paras.txt"),
         "slug": "article-ketang-guanli-chongtu.html", "category": "一鸣述评",
         "label": "时事评论", "date": "2026年12月11日", "date_iso": "2026-12-11",
@@ -1494,10 +1519,13 @@ for cfg in META:
         if cfg.get("body_image") and i == cfg.get("body_image_after"):
             blocks.append({"t": "img", "src": cfg["body_image"],
                            "cap": cfg.get("body_image_cap", "")})
+        for im in cfg.get("body_images", []):
+            if i == im.get("after"):
+                blocks.append({"t": "img", "src": im["src"], "cap": im.get("cap", "")})
         blocks.append({"t": "h" if is_h(i, s, cfg) else "p", "x": s})
     art = {k: v for k, v in cfg.items() if k not in
            ("paras", "highlight_idx", "highlight_kw", "highlight_short", "drop_kw", "drop_exact",
-            "body_image", "body_image_cap", "body_image_after")}
+            "body_image", "body_image_cap", "body_image_after", "body_images")}
     art["blocks"] = blocks
     # 作者：未单独指定时统一归为主理人雷一鸣，链接到主理人介绍页
     art["author"] = cfg.get("author", "雷一鸣")
