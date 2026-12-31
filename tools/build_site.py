@@ -104,7 +104,7 @@ def head(page, title, desc, keywords):
     cover_url = SITE_URL + ("assets/img/" + art["cover"] if art else "assets/img/og-image.png")
     og_img = cover_url
     og_alt = art["cover_alt"] if art else (BRAND + " · " + SLOGAN)
-    full_title = title if page == "index.html" else title + " | " + BRAND
+    full_title = title if (page == "index.html" or (art and art.get("exact_title"))) else title + " | " + BRAND
 
     is_detail = page.startswith("article-") or page.startswith("svc-")
     itemprop = ""
