@@ -11,6 +11,24 @@ W4 = os.path.join(PROJECT, "_work", "articles")
 
 META = [
     {
+        "paras": os.path.join(W4, "t1_paras.txt"),
+        "slug": "article-2026-ziji-hejie.html", "category": "一鸣述评",
+        "label": "时事评论", "date": "2027年1月2日", "date_iso": "2027-01-02",
+        "title": "这一年，我与自己和解了吗？——一鸣的自述",
+        "card_title": "这一年，我与自己和解了吗",
+        "full_title": "特刊｜这一年，我与自己和解了吗？——一鸣的自述",
+        "summary": "回望2026年：身体的提醒、自由职业的压力、写作的慰藉与始终放不下的教育情怀，写给自己的年终交待。",
+        "teaser": "给2026年的自己一个交待",
+        "cover": "cover-t1.jpg", "cover_alt": "阅读与自省主题插画",
+        "tags": ["年终自述", "中年思考", "教育情怀", "与自己和解"],
+        "keywords": "2026年终总结,一鸣自述,中年思考,教育情怀,与自己和解,雷一鸣工作室",
+        "desc": "雷一鸣年终自述：回望2026年的身体、生活、写作与教育思考，在疲惫与坚持之间，给自己一个平静的交待。",
+        "highlight_kw": [],
+        "see_also": [("一鸣述评", "topic-yiming.html"),
+                     ("与自己和解", "article-hejie.html"),
+                     ("从阿Q到中年人", "article-aq-jingshen-shengli.html")],
+    },
+    {
         "paras": os.path.join(W4, "s1_paras.txt"),
         "slug": "article-ai-chujing-dianshang.html", "category": "高教观察",
         "label": "高等教育", "date": "2026年12月15日", "date_iso": "2026-12-15",
